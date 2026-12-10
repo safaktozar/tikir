@@ -20,12 +20,15 @@ Tanıtım sayfası: **[safaktozar.com.tr/tikir](https://safaktozar.com.tr/tikir/
 Tıkır ekranının altında, görev çubuğunun ya da Dock'un hemen üstünde oturur. Her pencerenin üstünde durur ama tıklamalarını arkadaki pencereye geçirir; işine karışmaz.
 
 - **Seninle yazar.** Hangi programda yazarsan yaz, soldaki tuşlara sol, sağdakilere sağ patisiyle basar. Hızlandıkça coşar.
+- **Farede de seninle.** Fare modunu açarsan sağ patisi küçük faresinin üstünde durur. Sen tıkladıkça o da tıklar, kaydırınca tekerleği çevirir. Menüden açıp kapatabilirsin.
 - **Okşanmayı sever.** İmleci başında yavaşça gezdir, gözlerini kısıp mırlar. İmleci yanında hızlı sallarsan avlanır, yakaladıklarını sayar.
 - **Gezinir.** Bir süre yazmazsan klavyesinden atlayıp ekranın altında yürür, gerinir, geri döner. Yazmaya başlayınca koşarak masasına gelir.
 - **Programını tanır.** Kod yazarken gözlük, çizimde bere takar. Video açıkken mısır yer. Toplantıda "sessiz" tabelasını koyup susar.
 - **Saati bilir.** Sabah kahvesi olur, gece yarısından sonra takkesini giyer, sık esner.
 - **Sağlığını düşünür.** 25 dakikalık Pomodoro, 50 dakika aralıksız yazınca mola, 45 dakikada bir su hatırlatması.
 - **Yazdıkça aksesuar kazanır.** Fular, gözlük, kulaklık, fes.
+
+<p align="center"><img src="img/fare.png" width="560" alt="Farenin sol ve sağ tuşuna basıyor"></p>
 
 <p align="center"><img src="img/oksaniyor.png" width="400" alt="Okşanınca mırlıyor"> <img src="img/yuruyor.png" width="400" alt="Ekranın altında yürüyor"></p>
 
@@ -41,7 +44,7 @@ Tıkır o saatte kapalıysa, açıldığında kaçırdığın notu söyler.
 
 ## Gizlilik
 
-- Tuşlar **yalnızca sayılır**. Ne yazdığın kaydedilmez, hiçbir yere gönderilmez.
+- Tuşlar ve tıklamalar **yalnızca sayılır**. Ne yazdığın, nereye tıkladığın kaydedilmez, hiçbir yere gönderilmez.
 - Kedi yalnızca hangi tarafa basıldığını bilir. Küçük klavyesinde o taraftan rastgele bir tuş yanar, böylece ekran paylaşırken şifren okunamaz.
 - Tıkır **internete hiç bağlanmaz**. Ayarların ve notların yalnız senin bilgisayarında durur.
 
@@ -57,7 +60,7 @@ Tıkır o saatte kapalıysa, açıldığında kaçırdığın notu söyler.
 
 ## English
 
-Tıkır is a free desktop cat for Windows and Mac. It sits above your taskbar, taps its paws as you type in any app, purrs when you pet it with the cursor, walks along the bottom of your screen in 3D when you take a break, and reminds you of notes you leave for it (click it 3 times). Keys are only counted, never recorded, and the app never connects to the internet. Download links are above.
+Tıkır is a free desktop cat for Windows and Mac. It sits above your taskbar, taps its paws as you type in any app, clicks along with your mouse (optional mouse mode), purrs when you pet it with the cursor, walks along the bottom of your screen in 3D when you take a break, and reminds you of notes you leave for it (click it 3 times). Keys are only counted, never recorded, and the app never connects to the internet. Download links are above.
 
 ---
 
