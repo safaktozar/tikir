@@ -19,7 +19,7 @@ Tanıtım sayfası: **[safaktozar.com.tr/tikir](https://safaktozar.com.tr/tikir/
 
 Tıkır ekranının altında, görev çubuğunun ya da Dock'un hemen üstünde oturur. Her pencerenin üstünde durur ama tıklamalarını arkadaki pencereye geçirir; işine karışmaz.
 
-- **Seninle yazar.** Hangi programda yazarsan yaz, soldaki tuşlara sol, sağdakilere sağ patisiyle basar. Hızlandıkça coşar.
+- **Seninle yazar.** Hangi programda yazarsan yaz, klavyenin hangi yanına basarsan o yandaki patisiyle basar. Hızlandıkça coşar.
 - **Farede de seninle.** Fare modunu açarsan sağ patisi küçük faresinin üstünde durur. Sen tıkladıkça o da tıklar, kaydırınca tekerleği çevirir. Menüden açıp kapatabilirsin.
 - **Okşanmayı sever.** İmleci başında yavaşça gezdir, gözlerini kısıp mırlar. İmleci yanında hızlı sallarsan avlanır, yakaladıklarını sayar.
 - **Gezinir.** Bir süre yazmazsan klavyesinden atlayıp ekranın altında yürür, gerinir, geri döner. Yazmaya başlayınca koşarak masasına gelir.
