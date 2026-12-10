@@ -46,7 +46,8 @@ Tıkır o saatte kapalıysa, açıldığında kaçırdığın notu söyler.
 
 - Tuşlar ve tıklamalar **yalnızca sayılır**. Ne yazdığın, nereye tıkladığın kaydedilmez, hiçbir yere gönderilmez.
 - Kedi yalnızca hangi tarafa basıldığını bilir. Küçük klavyesinde o taraftan rastgele bir tuş yanar, böylece ekran paylaşırken şifren okunamaz.
-- Tıkır **internete hiç bağlanmaz**. Ayarların ve notların yalnız senin bilgisayarında durur.
+- Tıkır internete **yalnız yeni sürüm var mı diye bakmak için** çıkar (bu depodaki sürüm listesine). Yeni sürümü kendisi indirir, kediyle haber verir. Menüdeki "Güncellemeleri kendisi alsın" seçeneğiyle kapatabilirsin.
+- Ayarların ve notların yalnız senin bilgisayarında durur.
 
 ## Kurulum notları
 
@@ -60,7 +61,7 @@ Tıkır o saatte kapalıysa, açıldığında kaçırdığın notu söyler.
 
 ## English
 
-Tıkır is a free desktop cat for Windows and Mac. It sits above your taskbar, taps its paws as you type in any app, clicks along with your mouse (optional mouse mode), purrs when you pet it with the cursor, walks along the bottom of your screen in 3D when you take a break, and reminds you of notes you leave for it (click it 3 times). Keys are only counted, never recorded, and the app never connects to the internet. Download links are above.
+Tıkır is a free desktop cat for Windows and Mac. It sits above your taskbar, taps its paws as you type in any app, clicks along with your mouse (optional mouse mode), purrs when you pet it with the cursor, walks along the bottom of your screen in 3D when you take a break, and reminds you of notes you leave for it (click it 3 times). Keys and clicks are only counted, never recorded or sent anywhere. The only thing it fetches from the internet is the update check against this repository, which you can turn off from the menu. Download links are above.
 
 ---
 
